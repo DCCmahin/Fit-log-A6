@@ -1,36 +1,24 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-## Getting Started
+# Project name : Fit-log-A6
 
-First, run the development server:
+## Short Description
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Fit-log-A6 is a modern and responsive workout library web application built with Next.js. It allows users to explore different workouts, view exercise details, create personal workout plans, and save their favorite workouts in a wishlist.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Technologies Used
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- **Next.js** – React framework for building the application.
+- **React** – For building reusable UI components.
+- **TypeScript** – For type-safe development.
+- **Tailwind CSS** – For styling and responsive design.
+- **DaisyUI** – For ready-to-use UI components.
+- **Lucide React** – For icons.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 5 Key Features
 
-## Learn More
+1. **Workout Library:** Browse different workouts targeting various muscle groups.
+2. **Workout Details:** View detailed information about each workout.
+3. **Personal Workout Plan:** Add selected workouts to your own workout plan.
+4. **Wishlist Management:** Save and manage your favorite workouts.
+5. **Responsive Design:** Enjoy a smooth experience on desktop, tablet, and mobile devices.
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
